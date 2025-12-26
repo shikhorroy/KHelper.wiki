@@ -1,7 +1,19 @@
 <p align="center">
-  <img src="https://github.com/shikhorroy/KHelper/blob/main/src/main/resources/META-INF/pluginIcon_dark.svg"
-       width="240"
-       alt="KHelper icon" />
+  <picture>
+    <source
+      srcset="https://raw.githubusercontent.com/shikhorroy/KHelper/main/src/main/resources/META-INF/pluginIcon_dark.svg"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://raw.githubusercontent.com/shikhorroy/KHelper/main/src/main/resources/META-INF/pluginIcon.svg"
+      media="(prefers-color-scheme: light)"
+    />
+    <img
+      src="https://raw.githubusercontent.com/shikhorroy/KHelper/main/src/main/resources/META-INF/pluginIcon.svg"
+      alt="KHelper Plugin Icon"
+      width="240"
+    />
+  </picture>
 </p>
 
 Welcome to the KHelper wiki!
