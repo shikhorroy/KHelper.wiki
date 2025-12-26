@@ -1,4 +1,4 @@
-**KHelper** - Kotlin Competitive Programming Plugin for IntelliJ IDEA
+**KHelper** - Kotlin (& Java) Competitive Programming Plugin for IntelliJ IDEA
 
 - License: MIT
 - Author: Shikhor Kumer Roy
