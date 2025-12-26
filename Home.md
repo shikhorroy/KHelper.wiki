@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://github.com/shikhorroy/KHelper/blob/main/src/main/resources/META-INF/pluginIcon_dark.svg"
+       width="240"
+       alt="KHelper icon" />
+</p>
+
 Welcome to the KHelper wiki!
 
 **KHelper** is a powerful IntelliJ IDEA plugin designed to significantly enhance the competitive programming experience
