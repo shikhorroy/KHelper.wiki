@@ -1,5 +1,3 @@
----
-
 **KHelper** — Kotlin Competitive Programming Plugin for IntelliJ IDEA  
 
 - GitHub: https://github.com/shikhorroy/KHelper  
