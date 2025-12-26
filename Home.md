@@ -16,6 +16,12 @@
   </picture>
 </p>
 
+<h1 align="center">KHelper</h1>
+
+<p align="center">
+  <em>KHelper takes care of non-productive work, so you can focus on problem solving.</em>
+</p>
+
 Welcome to the KHelper wiki!
 
 **KHelper** is a powerful IntelliJ IDEA plugin designed to significantly enhance the competitive programming experience
