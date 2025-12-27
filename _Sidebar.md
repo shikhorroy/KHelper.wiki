@@ -1,3 +1,4 @@
 - [Home](Home)
 - [Key Features](Key-Features)
 - [KHelper Setup](Khelper-Setup)
+- [Problem Solving Using KHelper] (Solve a Problem Using KHelper)
