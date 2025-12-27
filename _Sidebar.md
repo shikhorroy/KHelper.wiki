@@ -1,2 +1,3 @@
 - [Home](Home)
 - [Key Features](Key-Features)
+- [KHelper Setup](Khelper-Setup)
