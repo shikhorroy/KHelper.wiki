@@ -2,7 +2,7 @@
 
 To install KHelper you have two options:
 1. You can search KHelper and install it form Intellij IDEA [plugin marketplace](https://plugins.jetbrains.com/) or
-2. Download the latest release from [here](https://github.com/shikhorroy/KHelper/releases) and install manually
+2. Download the latest release from [here](https://github.com/shikhorroy/KHelper/releases) and install it manually
 
 # Configuration
 
