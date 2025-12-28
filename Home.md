@@ -11,7 +11,7 @@
     <img
       src="https://raw.githubusercontent.com/shikhorroy/KHelper/main/src/main/resources/META-INF/pluginIcon.svg"
       alt="KHelper Plugin Icon"
-      width="240"
+      width="200"
     />
   </picture>
 </p>
@@ -19,7 +19,18 @@
 <h1 align="center">KHelper</h1>
 
 <p align="center">
-  <em>KHelper takes care of non-productive work, so you can focus on problem solving.</em>
+  <strong>Competitive Programming Plugin for IntelliJ IDEA</strong>
+</p>
+
+<p align="center">
+  Automates setup, testing, and submission - so you can focus purely on problem-solving.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Kotlin-blueviolet" />
+  <img src="https://img.shields.io/badge/Language-Java-red" />
+  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-Compatible-blue" />
+  <img src="https://img.shields.io/badge/License-MIT-green" />
 </p>
 
 Welcome to the KHelper wiki!
