@@ -32,4 +32,4 @@ To install KHelper you have two options:
    <img alt="image" src="https://github.com/user-attachments/assets/b355cc0c-99a9-44ea-8ddb-f5261cdebb3e" />
 
 
-Congratulations! You successfully setup your KHelper tool. 👏
+Congratulations! You successfully setup your KHelper plugin. 👏
