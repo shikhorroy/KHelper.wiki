@@ -1,7 +1,10 @@
 # Installation
 
 To install KHelper you have two options:
-1. You can search KHelper and install it form Intellij IDEA [plugin marketplace](https://plugins.jetbrains.com/) or
+1. You can search KHelper in Jetbrians Marketplace from IntelliJ IDEA (Go to `Settings > Plugins > KHelper`)
+
+<img width="664" height="515" alt="Jetbrains Marketplace" src="https://github.com/user-attachments/assets/e9b68cc4-2c8f-43d6-b616-b052bcc1c278" />
+
 2. Download the latest release from [here](https://github.com/shikhorroy/KHelper/releases) and install it manually (`Settings > Plugins > Install Plugin from Disk`)
 
 <img width="672" height="544" alt="image" src="https://github.com/user-attachments/assets/433d6c79-28f1-46d2-8b14-c9fe362b69ca" />
