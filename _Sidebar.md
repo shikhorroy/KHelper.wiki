@@ -1,4 +1,5 @@
 - [Home](Home)
 - [Key Features](Key-Features)
-- [KHelper Setup](Khelper-Setup)
+- [KHelper Setup](KHelper-Setup)
 - [Problem Solving Using KHelper](Problem-Solving-Using-KHelper)
+- [Troubleshooting](Troubleshooting)
